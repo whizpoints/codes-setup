@@ -3,7 +3,7 @@
 # ==============================================================================
 # 1. Installs/Configures Git for Windows
 # 2. Installs/Configures Stable Node.js LTS & npm (with system PATH setup)
-# 3. Synchronizes all 18 official Whizpoints repositories
+# 3. Synchronizes all 22 official Whizpoints repositories
 # 4. Performs health check and displays environment diagnostics
 # ==============================================================================
 
@@ -73,9 +73,9 @@ if (Test-Path $installNodeScript) {
 Write-Host ""
 
 # ------------------------------------------------------------------------------
-# STEP 3: Synchronize All 18 Workspaces
+# STEP 3: Synchronize All 22 Workspaces
 # ------------------------------------------------------------------------------
-Write-Host "[STEP 3/3] Synchronizing all 18 Whizpoints Repositories..." -ForegroundColor Yellow
+Write-Host "[STEP 3/3] Synchronizing all 22 Whizpoints Repositories..." -ForegroundColor Yellow
 $downloadScript = Join-Path $scriptDir "download_codes.ps1"
 
 if (Test-Path $downloadScript) {

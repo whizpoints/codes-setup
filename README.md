@@ -1,6 +1,6 @@
 # Whizpoints Codes Setup & Environment Manager
 
-Automated setup suite to provision, configure, and synchronize the entire **Whizpoints** developer environment and all **18 repositories** into your `Documents\codes` directory on any Windows PC.
+Automated setup suite to provision, configure, and synchronize the entire **Whizpoints** developer environment and all **22 repositories** into your `Documents\codes` directory on any Windows PC.
 
 ---
 
@@ -14,7 +14,7 @@ cd codes-setup
 ```
 
 ### Option 1: 1-Click Complete Environment Setup (Recommended)
-Installs **Node.js LTS**, configures **Git**, sets up system **PATH** variables, and synchronizes all **18 repositories**:
+Installs **Node.js LTS**, configures **Git**, sets up system **PATH** variables, and synchronizes all **22 repositories**:
 
 - **Command Prompt (CMD):** Double-click `setup_all.cmd` or run:
   ```cmd
@@ -61,7 +61,7 @@ If Node.js and Git are already configured and you only want to download or updat
 
 ---
 
-## 📦 Synchronized Repositories (18 Workspaces)
+## 📦 Synchronized Repositories (22 Workspaces)
 
 All repositories are cloned or pulled directly into `%USERPROFILE%\Documents\codes`:
 
@@ -85,6 +85,10 @@ All repositories are cloned or pulled directly into `%USERPROFILE%\Documents\cod
 | 16 | `whizpoint-main` | `main` | `https://github.com/whizpoints/whizpoint.git` | Core Whizpoint production application hub |
 | 17 | `Whiz_POS-master` | `main` | `https://github.com/whizpoints/Whiz.POS.m.git` | Enterprise Point of Sale (POS) retail & inventory suite |
 | 18 | `fix\Whiz_POS-master` | `master` | `https://github.com/whizpoints/Whiz_POS.git` | POS hotfix and maintenance workspace |
+| 19 | `checkout` | `main` | `https://github.com/whizpoints/checkout.git` | Whizpoint Checkout payment links, M-Pesa and PayPal checkout platform |
+| 20 | `infra-ledger` | `main` | `https://github.com/whizpoints/infra-ledger.git` | Infrastructure ledger records and reporting service |
+| 21 | `whizpoint-api` | `main` | `https://github.com/whizpoints/whizpoint-api.git` | Whizpoint WhatsApp Messaging API - sessions, API keys and webhooks (private repo) |
+| 22 | `public` | `main` | `https://github.com/whizpoints/public-assets.git` | Stock/catalog images cloned into the `public` folder (private repo) |
 
 ---
 

@@ -1,5 +1,5 @@
 # ==============================================================================
-# Whizpoints Codes Downloader & Synchronization Script (18 Repositories)
+# Whizpoints Codes Downloader & Synchronization Script (22 Repositories)
 # ==============================================================================
 # Clones and synchronizes all official Whizpoints workspaces and tools.
 # Automatically validates Git and Node.js LTS environments before syncing.
@@ -67,7 +67,7 @@ if (-not (Test-Path $codesDir)) {
 Set-Location $codesDir
 
 # ------------------------------------------------------------------------------
-# 4. Master Repository Manifest (All 18 Repositories)
+# 4. Master Repository Manifest (All 22 Repositories)
 # ------------------------------------------------------------------------------
 $repos = @(
     @{ Folder = "flash-pass"; Branch = "main"; Url = "https://github.com/whizpoints/tickets.git"; Desc = "Ticket and event pass management system" },
@@ -87,7 +87,11 @@ $repos = @(
     @{ Folder = "whizpoint-email-worker"; Branch = "main"; Url = "https://github.com/whizpoints/whizpoint-email-worker.git"; Desc = "Brevo SMTP transactional email dispatch worker" },
     @{ Folder = "whizpoint-main"; Branch = "main"; Url = "https://github.com/whizpoints/whizpoint.git"; Desc = "Whizpoint primary application and operations hub" },
     @{ Folder = "Whiz_POS-master"; Branch = "main"; Url = "https://github.com/whizpoints/Whiz.POS.m.git"; Desc = "Enterprise Point of Sale (POS) inventory & retail system" },
-    @{ Folder = "fix\Whiz_POS-master"; Branch = "master"; Url = "https://github.com/whizpoints/Whiz_POS.git"; Desc = "Whiz POS master patch and maintenance workspace" }
+    @{ Folder = "fix\Whiz_POS-master"; Branch = "master"; Url = "https://github.com/whizpoints/Whiz_POS.git"; Desc = "Whiz POS master patch and maintenance workspace" },
+    @{ Folder = "checkout"; Branch = "main"; Url = "https://github.com/whizpoints/checkout.git"; Desc = "Whizpoint Checkout payment links, M-Pesa and PayPal checkout platform" },
+    @{ Folder = "infra-ledger"; Branch = "main"; Url = "https://github.com/whizpoints/infra-ledger.git"; Desc = "Infrastructure ledger records and reporting service" },
+    @{ Folder = "whizpoint-api"; Branch = "main"; Url = "https://github.com/whizpoints/whizpoint-api.git"; Desc = "Whizpoint WhatsApp Messaging API - sessions, API keys and webhooks (private repo)" },
+    @{ Folder = "public"; Branch = "main"; Url = "https://github.com/whizpoints/public-assets.git"; Desc = "Stock and catalog images (assets/img) - cloned into the public folder (private repo)" }
 )
 
 # ------------------------------------------------------------------------------

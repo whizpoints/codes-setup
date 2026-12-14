@@ -49,7 +49,7 @@ if not exist "!CODES_DIR!" (
 cd /d "!CODES_DIR!"
 echo.
 
-REM 4. Clone or pull all 18 repositories
+REM 4. Clone or pull all 22 repositories
 call :clone_or_pull "https://github.com/whizpoints/tickets.git" "flash-pass" "main"
 call :clone_or_pull "https://github.com/whizpoints/re.git" "flipbook" "main"
 call :clone_or_pull "https://github.com/whizpoints/idmaker.git" "idmaker" "main"
@@ -71,10 +71,14 @@ call :clone_or_pull "https://github.com/whizpoints/Whiz.POS.m.git" "Whiz_POS-mas
 REM Nested repo inside fix\Whiz_POS-master
 if not exist "!CODES_DIR!\fix" mkdir "!CODES_DIR!\fix"
 call :clone_or_pull "https://github.com/whizpoints/Whiz_POS.git" "fix\Whiz_POS-master" "master"
+call :clone_or_pull "https://github.com/whizpoints/checkout.git" "checkout" "main"
+call :clone_or_pull "https://github.com/whizpoints/infra-ledger.git" "infra-ledger" "main"
+call :clone_or_pull "https://github.com/whizpoints/whizpoint-api.git" "whizpoint-api" "main"
+call :clone_or_pull "https://github.com/whizpoints/public-assets.git" "public" "main"
 
 echo.
 echo =======================================================
-echo     All 18 repositories are synchronized and up to date!
+echo     All 22 repositories are synchronized and up to date!
 echo     Saved in: "!CODES_DIR!"
 echo =======================================================
 echo.
